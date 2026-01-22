@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.heading {
+    background-image: url("https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/seabg.png");
+    padding: 35px;
+
+    background-size: cover;
+
+}
+
+.view {
+    color: #21130d;
+    text-decoration: underline;
+    font-size: 35px;
+    font-family: "playfair display sc";
+    margin: 25px;
+}
+
+.para {
+    padding: 25px;
+    background-color: white;
+}
+
+
+.tajmahal {
+    font-family: "lobster";
+    font-size: 18px;
+
+}
+
+.mahal {
+    font-family: "playfair display sc";
+    font-weight: bold;
+    text-decoration: underline;
+}
